@@ -3,6 +3,9 @@
 
   <remote name="arrowos-hk" fetch="https://github.com/ArrowOS-HK" />
 
+  <remote  name="lineage"
+           fetch="https://github.com/LineageOS" />
+
   <project path="bionic" name="android_bionic" remote="arrowos-hk" revision="arrow-13.1" />
   <project path="build/make" name="android_build" remote="arrowos-hk" revision="arrow-13.1">
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
@@ -92,5 +95,17 @@
   <project path="external/bouncycastle" name="android_external_bouncycastle" remote="arrowos-hk" revision="arrow-13.1" />
   <project path="vendor/arrow" name="android_vendor_arrow" remote="arrowos-hk" revision="arrow-13.1" />
   <project path="vendor/support" name="android_vendor_support" remote="arrowos-hk" revision="arrow-13.1" />
+
+  <!-- Webview -->
+  <remove-project name="platform/external/chromium-webview" />
+  <project path="external/chromium-webview/patches" name="android_external_chromium-webview_patches" groups="pdk" revision="main" remote="lineage" >
+    <linkfile src="os_pickup.mk" dest="external/chromium-webview/Android.mk" />
+    <linkfile src="CleanSpec.mk" dest="external/chromium-webview/CleanSpec.mk" />
+    <linkfile src="README" dest="external/chromium-webview/README" />
+  </project>
+  <project path="external/chromium-webview/prebuilt/arm" name="android_external_chromium-webview_prebuilt_arm" groups="pdk" revision="main" remote="lineage" />
+  <project path="external/chromium-webview/prebuilt/arm64" name="android_external_chromium-webview_prebuilt_arm64" groups="pdk" revision="main" remote="lineage" />
+  <project path="external/chromium-webview/prebuilt/x86" name="android_external_chromium-webview_prebuilt_x86" groups="pdk" revision="main" remote="lineage" />
+  <project path="external/chromium-webview/prebuilt/x86_64" name="android_external_chromium-webview_prebuilt_x86_64" groups="pdk" revision="main" remote="lineage" />
 
 </manifest>
