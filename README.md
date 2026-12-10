@@ -11,7 +11,7 @@ familiar with [Git and Repo](https://source.android.com/setup/build/downloading)
 To initialize your local repository, use command:
 
 ```bash
-repo init -u https://github.com/ArrowOS-HK/android_manifest.git -b arrow-13.1_ext
+repo init -u https://github.com/ArrowOS-HK/android_manifest.git -b arrow-13.1_ext --git-lfs
 ```
 
 Then sync up:
@@ -33,6 +33,9 @@ ro.ext.processor=(example Snapdragon 665)
 ro.ext.battery=(example 4000)
 ro.ext.camera.front=(example 13)
 ro.ext.camera.rear=(example 48,8,2,2)
+
+# Dolby
+TARGET_USE_DOLBY := true/false 
 ```
 
 Add your device photo and smartphone brand logo to the Settings overlay [like this example](https://github.com/mipa-ginkgo/device_xiaomi_ginkgo/tree/arrow-13.1/overlay/packages/apps/Settings/res/drawable).
