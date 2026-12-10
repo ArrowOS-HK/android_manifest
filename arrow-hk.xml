@@ -95,6 +95,7 @@
   <remove-project name="platform/external/bouncycastle" />
   <project path="external/bouncycastle" name="android_external_bouncycastle" remote="arrowos-hk" revision="arrow-13.1" />
   <project path="vendor/arrow" name="android_vendor_arrow" remote="arrowos-hk" revision="arrow-13.1" />
+  <project path="vendor/lunaris/dolby" name="android_vendor_lunaris_dolby" remote="arrowos-hk" revision="arrow-13.1" />
   <project path="vendor/support" name="android_vendor_support" remote="arrowos-hk" revision="arrow-13.1" />
 
   <!-- Webview -->
